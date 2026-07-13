@@ -41,6 +41,20 @@ In scope:
 Out of scope: platform-specific tuning, licensing guidance, and anything that
 would require exposing real project material.
 
+## Pattern index
+
+| Pattern | Use it when… | Outcome |
+|---------|--------------|---------|
+| [Record-Centric Design](docs/record-centric-design.md) | Defining the core entities, relationships, lifecycle, and stable identifiers for an application. | One governed source of truth for interfaces, processes, reports, and security. |
+| [RBAC & Permissions Matrix](docs/rbac-permissions-matrix.md) | Translating job responsibilities into groups and explicit object permissions. | Auditable least-privilege access without user-by-user grants. |
+| [Integration Error Handling](docs/integration-error-handling.md) | Calling REST services, RPA bots, messaging, or databases that can fail or time out. | Consistent errors, bounded retries, idempotency, and supportable exception handling. |
+| [Audit Logging Checklist](docs/audit-logging-checklist.md) | A workflow must prove who changed what, when, and with which outcome. | Append-only, queryable evidence with safe detail and end-to-end correlation. |
+| [Deployment & Release Checklist](docs/deployment-release-checklist.md) | Promoting an application package through test, UAT, and production. | Reproducible releases with verification, traceability, and a defined rollback path. |
+
+The [architecture diagrams](diagrams/architecture.md) show how these patterns
+fit together across presentation, orchestration, data, integration, security,
+and audit layers.
+
 ## Architecture at a glance
 
 ```mermaid
