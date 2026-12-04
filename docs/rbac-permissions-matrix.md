@@ -35,8 +35,8 @@ Legend: **A** = Administrator, **E** = Editor, **V** = Viewer, **–** = No acce
 | Case record (edit)         | A          | E             | E             | –         | –        |
 | Case record (view)         | A          | E             | E             | V         | V        |
 | Task assignment            | A          | E             | E             | –         | –        |
-| Approval decision          | A          | –             | –             | E         | –        |
-| Audit events               | A          | V             | –             | –         | V        |
+| Approval decision          | –          | –             | –             | E         | –        |
+| Audit events               | V          | V             | –             | –         | V        |
 | Reports & dashboards       | A          | V             | V             | V         | V        |
 
 ## Design checklist
