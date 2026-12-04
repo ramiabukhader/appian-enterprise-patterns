@@ -36,6 +36,8 @@ erDiagram
         string status
         string priority
         datetime created_at
+        datetime updated_at
+        string owner_group
         datetime sla_due_at
     }
     TASK {
@@ -45,6 +47,7 @@ erDiagram
     }
     APPROVAL {
         string decision
+        string decided_by "individual approver, for segregation of duties"
         string decided_by_group
         datetime decided_at
     }
