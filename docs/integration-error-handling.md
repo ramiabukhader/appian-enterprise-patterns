@@ -23,8 +23,9 @@ fail. The pattern below makes those failures visible, safe, and recoverable.
 flowchart TD
     Start([Invoke integration]) --> Call[Call external system]
     Call --> OK{HTTP 2xx?}
-    OK -- Yes --> Validate[Validate payload shape]
-    Validate --> Done([Persist result])
+    OK -- Yes --> Validate{Payload shape valid?}
+    Validate -- Yes --> Done([Persist result])
+    Validate -- No --> Escalate
     OK -- No --> Class{Transient?}
     Class -- Yes --> Retry{Retries left?}
     Retry -- Yes --> Wait[Backoff + jitter] --> Call
