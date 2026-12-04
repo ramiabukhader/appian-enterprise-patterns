@@ -10,7 +10,7 @@ flowchart LR
     DEV[Development] -->|Package| TEST[Test / QA]
     TEST -->|Verified package| STAGE[Staging / UAT]
     STAGE -->|Approved package| PROD[Production]
-    PROD -.rollback.-> STAGE
+    PROD -.->|Rollback: redeploy previous approved package| PROD
 ```
 
 Promote the **same package** through each stage. Never rebuild per environment.
